@@ -1,0 +1,18 @@
+.heading{
+text-align: center;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.post{
+width: 130px;
+box-sizing: border-box;
+background-color: whitesmoke;
+padding: 20px o;
+padding-left: 0px;
+padding-right: 0px;
+margin: 10px;
+display: inline-block;
+border-radius: 10px;
+text-align: center;
+}
